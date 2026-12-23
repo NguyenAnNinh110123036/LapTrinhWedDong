@@ -1,0 +1,106 @@
+/* =========================================================
+   222_style.css - Giao diện trang đơn hàng + đăng nhập (đề 222)
+   Dùng lại biến màu trong 111_style.css
+   ========================================================= */
+
+/* ---------- Đăng nhập ---------- */
+.form-dangnhap {
+    max-width: 380px;
+    margin: 20px auto;
+    padding: 24px;
+    background: #fff;
+    border: 1px solid var(--vien);
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, .05);
+}
+.form-dangnhap h2 { margin: 0 0 16px; text-align: center; }
+.form-dangnhap label { display: block; margin-top: 10px; font-weight: 600; }
+.form-dangnhap input {
+    width: 100%;
+    padding: 9px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font: inherit;
+}
+.form-dangnhap button {
+    width: 100%;
+    margin-top: 16px;
+    padding: 10px;
+    border: 0;
+    border-radius: 8px;
+    background: var(--xanh);
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+.form-dangnhap button:hover { background: var(--xanh-dam); }
+.goi-y { margin: 14px 0 0; font-size: 12px; color: var(--chu-nhat); text-align: center; }
+
+/* ---------- Lọc trạng thái ---------- */
+.loc-trang-thai { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-bottom: 18px; }
+.loc-trang-thai a {
+    padding: 5px 16px;
+    background: #fff;
+    border: 1px solid var(--vien);
+    border-radius: 999px;
+}
+.loc-trang-thai a:hover { border-color: var(--xanh); color: var(--xanh); }
+.loc-trang-thai a.hien-tai { background: var(--xanh); border-color: var(--xanh); color: #fff; font-weight: 600; }
+
+/* ---------- Một đơn hàng ---------- */
+.don-hang {
+    margin-bottom: 18px;
+    background: #fff;
+    border: 1px solid var(--vien);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, .05);
+}
+.don-hang-dau {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+    padding: 14px 18px;
+    background: #f8fafc;
+    border-bottom: 1px solid var(--vien);
+}
+.thong-tin-kh h3 { margin: 0 0 4px; font-size: 16px; }
+.thong-tin-kh p { margin: 0; }
+.thong-tin-kh span { color: var(--chu-nhat); }
+
+.form-trang-thai { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.form-trang-thai select {
+    padding: 6px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font: inherit;
+}
+.form-trang-thai button {
+    padding: 7px 16px;
+    border: 0;
+    border-radius: 8px;
+    background: var(--luc);
+    color: #fff;
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+.form-trang-thai button:hover { filter: brightness(.9); }
+
+.nhan-trang-thai { padding: 2px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; }
+.tt-cho_xac_nhan { background: #fef3c7; color: #92400e; }
+.tt-dang_giao    { background: #dbeafe; color: var(--xanh-dam); }
+.tt-da_giao      { background: #dcfce7; color: #166534; }
+.tt-da_huy       { background: #fee2e2; color: #991b1b; }
+
+/* ---------- Bảng sản phẩm trong đơn ---------- */
+.bang-sp { width: 100%; border-collapse: collapse; }
+.bang-sp th, .bang-sp td { padding: 10px 14px; text-align: center; border-bottom: 1px solid var(--vien); }
+.bang-sp th { background: #f1f5f9; font-size: 13px; color: var(--chu-nhat); }
+.bang-sp img { height: 70px; box-shadow: 0 2px 6px rgba(0, 0, 0, .2); }
+.bang-sp .ten { text-align: left; font-weight: 600; }
+.bang-sp tfoot td { border-bottom: 0; background: #fffbeb; font-weight: 700; }
+.bang-sp tfoot td:first-child { text-align: right; }
+.bang-sp tfoot td:last-child { color: var(--do); font-size: 16px; }

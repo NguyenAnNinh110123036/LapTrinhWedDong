@@ -1,0 +1,47 @@
+/* =========================================================
+   333_style.css - Giao diện trang sách theo gian hàng (đề 333)
+   Dùng lại biến màu và thẻ sách trong 111_style.css
+   ========================================================= */
+
+.bo-cuc-gh { display: grid; grid-template-columns: 240px 1fr; gap: 20px; align-items: start; }
+
+/* ---------- Menu gian hàng ---------- */
+.menu-gh {
+    background: #fff;
+    border: 1px solid var(--vien);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, .05);
+}
+.menu-gh h2 { margin: 0; padding: 12px 16px; background: var(--xanh); color: #fff; font-size: 16px; }
+.menu-gh ul { list-style: none; margin: 0; padding: 6px; }
+.menu-gh a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 12px;
+    border-radius: 8px;
+    transition: .2s;
+}
+.menu-gh a:hover { background: #eff6ff; color: var(--xanh); }
+.menu-gh a.dang-chon { background: #dbeafe; color: var(--xanh-dam); font-weight: 700; }
+.so-sach {
+    min-width: 24px;
+    padding: 0 8px;
+    text-align: center;
+    background: var(--nen);
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--chu-nhat);
+}
+
+/* ---------- Danh sách sách (khung hẹp hơn nên 3 cột) ---------- */
+.luoi-3-cot { grid-template-columns: repeat(3, 1fr); }
+
+@media (max-width: 900px) {
+    .bo-cuc-gh { grid-template-columns: 1fr; }
+    .luoi-3-cot { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 520px) { .luoi-3-cot { grid-template-columns: 1fr; } }
